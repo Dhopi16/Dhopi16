@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile.jpeg" width="200" alt="Mary Hazel F. Abonitalla">
+  <img src="./profile.jpg" width="200" alt="Mary Hazel F. Abonitalla">
 </p>
  
  Hi, I'm Mary Hazel F. Abonitalla! 👋
