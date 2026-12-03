@@ -14,6 +14,40 @@ Bachelor of Science in Information Technology (BSIT)
 New Era University  
 2026 | Present
 
+💻 Projects
+
+🎥 Cinepop Cinema – Movie Booking System
+
+A Human-Computer Interaction (HCI) group project developed with Team YEY. Cinepop is a movie discovery and booking interface designed to provide users with an engaging and convenient cinema experience.
+
+Key Features:
+
+Browse movies and view currently showing films.
+
+Explore movie details, genres, and upcoming releases.
+
+View movie schedules and showtimes.
+
+Select seats and explore the ticket booking interface.
+
+Demo payment and checkout interface.
+
+Admin dashboard for managing cinema information.
+
+Live Website: [Visit Cinepop Cinema](https://cinepop-teamyey.netlify.app/)
+
+
+🏢 HOPE ERP Inc. – Enterprise Resource Planning System
+
+A group-developed ERP system designed to support business operations and management.
+
+My Role: Database Administrator (DB Admin)
+
+I was responsible for the database-related part of the project, contributing to the system's database development and management.
+
+Live Website: [Visit HOPE ERP Inc.](https://hope-erpinc.netlify.app/)
+
+
  🏆 Certifications
 
 - [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=F7F07B0BCF121CF30CECEA4185A30ABD4BBCB4364E0637367B6A9367F221C8AC)
