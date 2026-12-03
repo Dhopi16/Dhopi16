@@ -29,7 +29,6 @@ Second Year | Present
 
  📫 You May Reach Me At
 
-- **GitHub:** [Dhopi16](https://github.com/Dhopi16)
 - **LinkedIn:** [Mary Hazel Abonitalla](https://www.linkedin.com/in/mary-hazel-abonitalla-0a780433b/)
 - **Email:** [maryhazel.abonitalla@gmail.com](mailto:maryhazel.abonitalla@gmail.com)
 
