@@ -1,16 +1,24 @@
 <div align="center">
 
-<img src="./profile.jpg" width="180" alt="Mary Hazel F. Abonitalla">
+<img src="./profile" width="180" alt="Mary Hazel F. Abonitalla">
 
-# Hi, I'm **Mary Hazel F. Abonitalla!** 👋
+<h1>Mary Hazel F. Abonitalla</h1>
 
- About Me
+<h3>Second Year BS Information Technology Student</h3>
+
+<p>Welcome to my GitHub Profile!</p>
+
+</div>
+
+---
+
+##**About Me**
 
 I am Mary Hazel F. Abonitalla, a second-year Bachelor of Science in Information Technology (BSIT) student at New Era University. I am passionate about technology, programming, and database management. I enjoy learning new skills, exploring different technologies, and solving problems through creative and practical solutions. I am continuously improving my knowledge and skills as I pursue my journey in the field of Information Technology.
 
 ---
 
-🎓 **Education**
+##🎓 **Education**
 
 Bachelor of Science in Information Technology (BSIT)  
 New Era University  
@@ -18,10 +26,10 @@ New Era University
 
 ---
 
-💻 **Projects**
+##💻 **Projects**
 
 
-🎥 **Cinepop Cinema** – Movie Booking System
+###🎥 **Cinepop Cinema** – Movie Booking System
 
 A Human-Computer Interaction (HCI) group project developed with Team YEY. Cinepop is a movie discovery and booking interface designed to provide users with an engaging and convenient cinema experience.
 
@@ -43,7 +51,7 @@ Key Features:
 **Live Website:** [Visit Cinepop Cinema](https://cinepop-teamyey.netlify.app/)
 ---
 
-🏢 **HOPE ERP Inc.** – Enterprise Resource Planning System
+###🏢 **HOPE ERP Inc.** – Enterprise Resource Planning System
 
 A group-developed ERP system designed to support business operations and management.
 
@@ -55,7 +63,7 @@ I was responsible for the database-related part of the project, contributing to 
 **Live Website:** [Visit HOPE ERP Inc.](https://hope-erpinc.netlify.app/)
 ---
 
- 🏆 **Certifications**
+##🏆 **Certifications**
 
 - [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=F7F07B0BCF121CF30CECEA4185A30ABD4BBCB4364E0637367B6A9367F221C8AC)
 - [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=19CD072C4D837EA2963BC83EB68AA3012614736A5109A938DFECF118464E88DE)
@@ -64,7 +72,7 @@ I was responsible for the database-related part of the project, contributing to 
 
 ---
 
- 💻 **Skill Sets**
+##💻 **Skill Sets**
 
 - **Programming:** Java, JavaScript, HTML, CSS
 - **Databases:** SQL, IBM DB2 Cloud
@@ -72,7 +80,7 @@ I was responsible for the database-related part of the project, contributing to 
 
 ---
 
- 📫 **You May Reach Me At**
+ ##📫 **You May Reach Me At**
 
 - **LinkedIn:** [Mary Hazel Abonitalla](https://www.linkedin.com/in/mary-hazel-abonitalla-0a780433b/)
 - **Email:** [maryhazel.abonitalla@gmail.com](mailto:maryhazel.abonitalla@gmail.com)
