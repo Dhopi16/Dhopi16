@@ -34,7 +34,7 @@ Demo payment and checkout interface.
 
 Admin dashboard for managing cinema information.
 
-Live Website: [Visit Cinepop Cinema](https://cinepop-teamyey.netlify.app/)
+**Live Website:** [Visit Cinepop Cinema](https://cinepop-teamyey.netlify.app/)
 
 
 🏢 HOPE ERP Inc. – Enterprise Resource Planning System
@@ -45,7 +45,7 @@ My Role: Database Administrator (DB Admin)
 
 I was responsible for the database-related part of the project, contributing to the system's database development and management.
 
-Live Website: [Visit HOPE ERP Inc.](https://hope-erpinc.netlify.app/)
+**Live Website:** [Visit HOPE ERP Inc.](https://hope-erpinc.netlify.app/)
 
 
  🏆 Certifications
