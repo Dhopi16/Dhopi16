@@ -41,7 +41,6 @@ Admin dashboard for managing cinema information.
 
 
 **Live Website:** [Visit Cinepop Cinema](https://cinepop-teamyey.netlify.app/)
-
 ---
 
 🏢 **HOPE ERP Inc.** – Enterprise Resource Planning System
