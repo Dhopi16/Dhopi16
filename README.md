@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center"> <img src="photo.jpg" alt="Formal photo of Mary Hazel F. Abonitalla" width="200"> </p> <h1 align="center">Mary Hazel F. Abonitalla</h1>
+About Me
 
-<!--
-**Dhopi16/Dhopi16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Mary Hazel F. Abonitalla, a BS Information Technology student at New Era University. I am interested in coding and database management, and I enjoy learning new skills and solving problems.
 
-Here are some ideas to get you started:
+Education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+BS Information Technology
+New Era University
+2025 - Present
+
+Certifications
+Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate
+Oracle Cloud Data Management 2023 Certified Foundations Associate
+Oracle Cloud Infrastructure 2023 Certified Foundations Associate
+SQL and Relational Databases 101
+
+Skill Sets
+Category	Skills
+Programming	Java, JavaScript
+Databases	IBM Db2 on Cloud
+Tools	Lucidchart, Jaspersoft Studio, Eclipse, HTML
+
+You May Reach Me At
+LinkedIn: LinkedIn Profile
+Email: maryhazel.abonitalla@gmail.com
