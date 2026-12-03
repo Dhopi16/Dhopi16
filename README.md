@@ -1,6 +1,6 @@
 <div align="center">
 
-
+ <img src="./profile.jpg" width="180" alt="Mary Hazel F. Abonitalla">
 
 <h1>Mary Hazel F. Abonitalla</h1>
 
