@@ -25,7 +25,7 @@ Second Year | Present
 
 - **Programming:** Java, JavaScript, HTML, CSS
 - **Databases:** SQL, IBM DB2 Cloud
-- **Tools:** Lucidchart, Jaspersoft Studio, Eclipse
+- **Tools:** Lucidchart, Jaspersoft Studio, IntelliJ, VS Code
 
  📫 You May Reach Me At
 
