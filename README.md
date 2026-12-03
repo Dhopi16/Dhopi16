@@ -1,7 +1,4 @@
-<p align="center">
-  <img src="./profile.jpg" width="200" alt="Mary Hazel F. Abonitalla">
-</p>
- 
+
  Hi, I'm **Mary Hazel F. Abonitalla!** 👋
 
  About Me
@@ -27,17 +24,17 @@ A Human-Computer Interaction (HCI) group project developed with Team YEY. Cinepo
 
 Key Features:
 
-Browse movies and view currently showing films.
+- Browse movies and view currently showing films.
 
-Explore movie details, genres, and upcoming releases.
+- Explore movie details, genres, and upcoming releases.
 
-View movie schedules and showtimes.
+- View movie schedules and showtimes.
 
-Select seats and explore the ticket booking interface.
+- Select seats and explore the ticket booking interface.
 
-Demo payment and checkout interface.
+- Demo payment and checkout interface.
 
-Admin dashboard for managing cinema information.
+- Admin dashboard for managing cinema information.
 
 
 **Live Website:** [Visit Cinepop Cinema](https://cinepop-teamyey.netlify.app/)
