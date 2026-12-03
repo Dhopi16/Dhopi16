@@ -12,7 +12,7 @@ I am Mary Hazel F. Abonitalla, a second-year Bachelor of Science in Information 
 
 Bachelor of Science in Information Technology (BSIT)  
 New Era University  
-Second Year | Present
+2026 | Present
 
  🏆 Certifications
 
