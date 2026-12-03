@@ -16,7 +16,7 @@ New Era University
 
 💻 Projects
 
-🎥 Cinepop Cinema – Movie Booking System
+🎥 **Cinepop Cinema** – Movie Booking System
 
 A Human-Computer Interaction (HCI) group project developed with Team YEY. Cinepop is a movie discovery and booking interface designed to provide users with an engaging and convenient cinema experience.
 
@@ -37,7 +37,8 @@ Admin dashboard for managing cinema information.
 **Live Website:** [Visit Cinepop Cinema](https://cinepop-teamyey.netlify.app/)
 
 
-🏢 HOPE ERP Inc. – Enterprise Resource Planning System
+
+🏢 **HOPE ERP Inc.** – Enterprise Resource Planning System
 
 A group-developed ERP system designed to support business operations and management.
 
