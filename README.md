@@ -1,6 +1,6 @@
 <div align="center">
 
- <img src="./profile.jpg" width="180" alt="Mary Hazel F. Abonitalla">
+ <img src="./Formal.jpg" width="180" alt="Mary Hazel F. Abonitalla">
 
 <h1>Mary Hazel F. Abonitalla</h1>
 
@@ -76,7 +76,7 @@ I was responsible for the database-related part of the project, contributing to 
 
 - **Programming:** Java, JavaScript, HTML, CSS
 - **Databases:** SQL, IBM DB2 Cloud
-- **Tools:** Lucidchart, Jaspersoft Studio, IntelliJ, VS Code
+- **Tools:** Lucidchart, IBM Cloud, Jaspersoft Studio, IntelliJ, VS Code
 
 ---
 
